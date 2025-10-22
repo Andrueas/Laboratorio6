@@ -1,0 +1,211 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #2e4a62; 
+    color: #f2f2f2;
+}
+
+#contenedor {
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #3b5f7f;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #4da6ff;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.8rem;
+}
+
+header .lead {
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+#barra {
+    background-color: #0d1f2d;
+}
+
+#barra ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+#barra li {
+    margin: 0 10px;
+}
+
+#barra a {
+    display: block;
+    padding: 15px 25px;
+    color: #f2f2f2;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+#barra a:hover {
+    color: #00e6ff;
+}
+
+.post {
+    background: #4a7ea8;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 900px;
+}
+
+.post-body p {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    color: #f0f0f0;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.post-header h3 {
+    color: #00e6ff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+}
+
+.centrar-imagen {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.centrar-imagen img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #00e6ff;
+    transition: transform 0.3s ease;
+}
+
+.centrar-imagen img:hover {
+    transform: scale(1.03);
+}
+
+.galeria-2x2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.galeria-2x2 img {
+    width: calc(50% - 15px);
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #00e6ff;
+}
+
+.galeria-2x2 img:hover {
+    transform: scale(1.05);
+}
+
+.tabla-precios {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.tabla-precios th,
+.tabla-precios td {
+    border: 1px solid #00e6ff;
+    padding: 12px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.tabla-precios th {
+    background-color: #0077b6;
+    color: #fff;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.tabla-precios tr:hover {
+    background-color: rgba(0, 230, 255, 0.1);
+}
+
+footer {
+    background: #0d1f2d;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 3px solid #00e6ff;
+}
+
+footer h4 {
+    color: #00e6ff;
+    margin-bottom: 15px;
+}
+
+footer input[type="text"],
+footer input[type="email"] {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    margin: 5px;
+}
+
+.submitbutton {
+    background-color: #ff7f50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.submitbutton:hover {
+    background-color: #ff6347;
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    #barra ul {
+        flex-direction: column;
+    }
+    
+    .galeria-2x2 img {
+        width: 100%;
+    }
+}
